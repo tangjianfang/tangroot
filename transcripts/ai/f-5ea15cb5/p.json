@@ -1,0 +1,9 @@
+{
+  "confidence": 0.05,
+  "low_confidence_regions": [
+    "整页严重失焦，两列字影均不可辨认，字数为估算",
+    "左缘墨影性质不明"
+  ],
+  "mode": "read",
+  "model": "claude"
+}

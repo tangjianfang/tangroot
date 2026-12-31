@@ -1,0 +1,11 @@
+{
+  "confidence": 0.92,
+  "low_confidence_regions": [
+    "prepared 方向異常：read.jpg/base.jpg 橫躺 90°（字頂朝左），批清單「方向正: True」與實不符；已以 base.jpg 順時針旋轉 90° 之臨時檔 work/tmp/f-f6868402-p29-cw90.jpg 閱讀，原圖未改",
+    "第六列「錫社」之「社」字形從「土」，文義疑為「祉」之形訛，照錄原形",
+    "第五列「惓惓」第二字右旁上半筆畫黏連，據第一字形與文義錄「惓」",
+    "左下角鈐號末位被裁，未錄"
+  ],
+  "mode": "read",
+  "model": "claude"
+}

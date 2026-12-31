@@ -1,0 +1,9 @@
+{
+  "confidence": 0.93,
+  "low_confidence_regions": [
+    "第一列「我郎室如懸磬」之「郎室」文義未安，字形放大核對為「郎」，照錄",
+    "左下角手書數字（似「44」），未錄"
+  ],
+  "mode": "read",
+  "model": "claude"
+}

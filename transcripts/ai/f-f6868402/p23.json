@@ -1,0 +1,10 @@
+{
+  "confidence": 0.9,
+  "low_confidence_regions": [
+    "prepared 方向異常：read.jpg/thumb.jpg 文字逆時針橫躺 90°（字頂朝左），批清單「方向正: True」有誤；已順時針旋正 90° 識讀（work/tmp/tr013_p23_cw90.jpg），與 archive 原 PDF 第 23 頁渲染方向一致",
+    "第一列第四字字形確為「郎」（左良右阝），惟「亦郎」不辭，當為「亦即」之形誤；照錄「郎」原形，未改字",
+    "第二列「庻」為「庶」之異體，照錄原形"
+  ],
+  "mode": "read",
+  "model": "claude"
+}

@@ -1,0 +1,9 @@
+{
+  "confidence": 0.98,
+  "low_confidence_regions": [
+    "兩列之間細直欄線為灰黑色，原 PDF 彩色圖亦無朱色；粗篩稱「朱絲欄」未獲色彩支持，照實記",
+    "葉中背面透印為第 174 頁題記之鏡像，不錄"
+  ],
+  "mode": "read",
+  "model": "claude"
+}

@@ -1,0 +1,9 @@
+{
+  "confidence": 0.88,
+  "low_confidence_regions": [
+    "第1列末字「郎」字形確定（與p7「一郎」同形）但文義不順，疑為「耶」或抄誤",
+    "第4列「高下異質」照錄，文義待旁證"
+  ],
+  "mode": "read",
+  "model": "claude"
+}

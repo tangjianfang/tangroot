@@ -1,0 +1,9 @@
+{
+  "confidence": 0.95,
+  "low_confidence_regions": [
+    "prepared 方向異常：read.jpg/thumb.jpg 文字逆時針橫躺 90°（字頂朝左），批清單「方向正: True」有誤；已順時針旋正 90° 識讀（work/tmp/tr019_p151_cw90.jpg），與 archive 原 PDF 第 151 頁渲染方向一致",
+    "本面僅兩列有字，其餘為背面透印；右起第三列位置灰淡「氏 生一止」樣字跡為鏡像「胡氏 生二子」透印，不錄"
+  ],
+  "mode": "read",
+  "model": "claude"
+}

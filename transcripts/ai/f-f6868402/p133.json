@@ -1,0 +1,10 @@
+{
+  "confidence": 0.93,
+  "low_confidence_regions": [
+    "prepared 方向異常：read.jpg/base.jpg/thumb.jpg 均橫躺 90°（字頂朝左），批清單「方向正: True」與實不符；歸檔原 PDF 第 133 頁為豎向字頂朝上。已以 base.jpg 順時針旋轉 90° 之臨時檔 work/tmp/f-f6868402-p133-cw90.jpg 閱讀，原圖未改",
+    "首位小字注「清長／子」三字清晰，惟斷讀可作「清｜長子」或「清長｜子」，據本系單名之例以前者為長，正文照錄",
+    "左下角相機日期戳與手寫編號「7□」（末筆被裁），未錄"
+  ],
+  "mode": "read",
+  "model": "claude"
+}

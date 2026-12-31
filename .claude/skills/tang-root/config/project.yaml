@@ -1,0 +1,76 @@
+# 唐根录领域配置。引擎是通用的，这里是与零陵唐氏有关的全部预设；换一份配置即可服务别的姓氏。
+project:
+  name: 唐根录
+  surname: 唐
+  focus: 湖南省永州市零陵区
+
+# 内容类别：id 写入清单，dir 是归档子目录名
+categories:
+  - {id: zupu, name: 谱牒原件, dir: "01_谱牒原件"}
+  - {id: zongzhi, name: 新修谱与宗支简介, dir: "02_新修谱与宗支简介"}
+  - {id: kaozheng, name: 源流考证, dir: "03_源流考证"}
+  - {id: zibei, name: 字辈资料, dir: "04_字辈资料"}
+  - {id: guanfang, name: 官方参考, dir: "05_官方参考"}
+  - {id: xingshi, name: 姓氏典籍, dir: "06_姓氏典籍"}
+  - {id: diming, name: 地名与地图, dir: "07_地名与地图"}
+  - {id: shiwu, name: 宗族事务, dir: "08_宗族事务"}
+  - {id: yingxiang, name: 影像, dir: "09_影像"}
+  - {id: qita, name: 他支参考, dir: "10_他支参考"}
+  - {id: wuguan, name: 无关或私密, dir: "99_无关或私密"}
+
+classification:
+  unknown_category: 未定
+  # 按顺序匹配文件名，首组命中即定地域；都不命中记「未定」
+  regions:
+    川渝: [四川, 重庆, 荣昌, 泸县, 合川, 中江, 金堂, 资中, 广安, 南充, 云阳, 内江, 奉节, 梁平, 万州, 开江, 江津, 永川, 涪陵, 成都, 自贡, 宜宾, 泸州, 达州, 广元, 遂宁, 富顺, 威远]
+    零陵: [零陵, 三庙, 三胜, 福叟, 七甲, 凫底, 枫塘, 喜塘, 坪头, 菱角塘, 黄沙河, 永州]
+    永州其他: [东安, 祁阳, 祁东, 宁远, 新田, 江华, 双牌, 道县, 蓝山]
+    其他: [上海, 监利, 安远]
+  # 按顺序匹配文件名，首组命中即定支系；都不命中记「未定」
+  branches:
+    三庙: [三庙, 三胜]
+    七甲福叟: [七甲, 福叟]
+    枫塘: [枫塘, 鸟丝塘]
+    喜塘: [喜塘, 坪头]
+  # 按顺序匹配文件名，首条命中即定内容类别
+  rules:
+    - {id: 无关, category: wuguan, any: [生病情况, 签约时间安排表, 招生简章, 达人手册]}
+    - {id: 他支, category: qita, any: [上海唐氏, 监利, 江西安远, 客家, 思明公]}
+    - {id: 官方参考, category: guanfang, any: [中国家谱总目, 县志, 府志, 行政区划, 谱目, 云家谱]}
+    - {id: 姓氏典籍, category: xingshi, any: [姓氏, 万姓统谱, 萬姓統譜, 族谱集成, 族譜集成, 百家谱, 百家譜, 百家姓, 姓源]}
+    - {id: 字辈, category: zibei, any: [字辈, 字輩, 班辈]}
+    - {id: 地名地图, category: diming, any: [地名, 县图]}
+    - {id: 宗族事务, category: shiwu, any: [倡议书, 通知, 简报, QQ群大全, 家训, 一百问, 征订, 寻根问祖启示, 宗族文化]}
+    - {id: 源流考证, category: kaozheng, any: [来源考, 考证, 渊源, 源流, 寻根梦, 填川, 填四川]}
+    - {id: 谱牒原件, category: zupu, any: [族谱, 族譜, 家谱, 家譜, 谱书, 譜書, 世系图, 世系图, 世系图表, 联谱, 系世图, 谱节选, 唐氏谱, 世系]}
+    - {id: 宗支简介, category: zongzhi, any: [宗支, 支系, 简录, 简介, 后裔, 支脉, 宗族概况, 宗亲]}
+  # 层级默认值
+  tier_defaults: {zupu: T1, kaozheng: T1, zibei: T1, zongzhi: T2, diming: T2, shiwu: T2, yingxiang: T2, guanfang: T3, xingshi: T3, qita: T3, wuguan: T4}
+  # 谱牒原件若地域既非零陵也非未定，T1 降为 T2（他乡之谱不做双路校对）
+  downgrade_t1_categories: [zupu]
+  keep_t1_regions: [零陵, 未定]
+
+# 图像预处理：分档阈值与 token 换算系数
+preprocess:
+  base_long_edge: 2600      # 基准增强图长边上限
+  read_long_edge: 1568      # 识读档长边上限
+  char_height_target: {handwritten: 36, printed: 24}
+  tiles_max: 12             # 二维网格切块封顶数（Task 5 评审定 12；tests/test_prep.py 与 metrics 文档示例同值）
+  tile_overlap_ratio: 0.08
+  blank_ink_ratio: 0.005
+  crop_margin_ratio: 0.015
+  deskew_max_degrees: 5
+  toc_page_count_max: 200   # 超过此页数且 T3 的 PDF 视为大部头，只渲染目录页
+budget:
+  token_per_px: 750
+  proofread_factor: 1.0     # 校对 = 识读再读一遍
+  extraction_factor: 0.3    # 结构化抽取按识读的文本量折算
+
+# AI 识读：批次与校对阈值（识读由子代理看图完成，命令只做规划/校验/比对/落账）
+recognize:
+  scope: core              # core=T1 | related=T1+T2 | all=T1~T3
+  sheet_cells: 12          # 粗筛每批页数（一张拼贴）
+  transcribe_batch_read: 6 # 转写每批 read 页上限
+  transcribe_batch_tiles: 2
+  proofread_threshold: 0.85
+  diff_review_ratio: 0.05  # 双路差异字符占比超过此值 → 待复核

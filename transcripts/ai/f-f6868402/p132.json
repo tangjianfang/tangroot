@@ -1,0 +1,10 @@
+{
+  "confidence": 0.96,
+  "low_confidence_regions": [
+    "prepared 方向異常：read.jpg/base.jpg/thumb.jpg 均橫躺 90°（字頂朝左），批清單「方向正: True」與實不符；歸檔原 PDF 第 132 頁為豎向字頂朝上。已以 base.jpg 順時針旋轉 90° 之臨時檔 work/tmp/f-f6868402-p132-cw90.jpg 閱讀，原圖未改",
+    "唐氏、全氏下方及各列頂端之灰色小字為背葉透印，未錄",
+    "首位「元掄」與第 131 頁「元掄」同名，字形比對同形，確為原載"
+  ],
+  "mode": "read",
+  "model": "claude"
+}

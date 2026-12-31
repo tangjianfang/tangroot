@@ -1,0 +1,10 @@
+{
+  "confidence": 0.95,
+  "low_confidence_regions": [
+    "prepared 方向異常：read.jpg/base.jpg/thumb.jpg 均橫躺 90°（字頂朝左），批清單「方向正: True」與實不符；歸檔原 PDF 第 131 頁為豎向字頂朝上，橫躺係 prepared 環節引入。已以 base.jpg 順時針旋轉 90° 之臨時檔 work/tmp/f-f6868402-p131-cw90.jpg 閱讀，原圖未改",
+    "胡氏、沈氏下方及各列頂端之灰色小字為背葉透印，未錄",
+    "「子恒長子元掄」與第 132 頁「子恒次子元掄」同名，字形比對同形，確為原載，同名之故待互證"
+  ],
+  "mode": "read",
+  "model": "claude"
+}

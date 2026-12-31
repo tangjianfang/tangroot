@@ -1,0 +1,8 @@
+{
+  "confidence": 0.95,
+  "low_confidence_regions": [
+    "照片略斜；題名背後封面透印字跡未錄"
+  ],
+  "mode": "read",
+  "model": "claude"
+}

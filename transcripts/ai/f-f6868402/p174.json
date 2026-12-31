@@ -1,0 +1,10 @@
+{
+  "confidence": 0.93,
+  "low_confidence_regions": [
+    "prepared 方向異常：read.jpg/thumb.jpg 文字逆時針橫躺 90°（字頂朝左），批清單「方向正: True」有誤；已順時針旋正 90° 識讀（work/tmp/tr019_p174_cw90.jpg），與 archive 原 PDF 第 174 頁渲染方向一致",
+    "第二列首字放大為「湟」（氵＋皇），字形明確；「湟中」義未詳（居地名或堂號），照錄",
+    "「鶏」原葉為奚旁鳥旁之異體，照錄作「鶏」"
+  ],
+  "mode": "read",
+  "model": "claude"
+}

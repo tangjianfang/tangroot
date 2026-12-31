@@ -1,0 +1,12 @@
+# 唐根录运行依赖（Python 3.12）
+pymupdf>=1.27,<2
+pillow>=12,<13
+opencv-python-headless>=4.10,<5
+numpy>=2,<3
+pyyaml>=6,<7
+py7zr>=1,<2
+olefile>=0.47
+xlrd>=2.0.2
+openpyxl>=3.1
+python-docx>=1.2
+striprtf>=0.0.35

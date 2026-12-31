@@ -1,0 +1,8 @@
+{
+  "confidence": 0.92,
+  "low_confidence_regions": [
+    "prepared 方向異常：read.jpg 橫放（字頂朝左），經核 PDF 原頁掃描照片即如此；識讀時順時針旋正 90°（work/tmp/tr011_p9_cw_full.jpg），未改原圖"
+  ],
+  "mode": "read",
+  "model": "claude"
+}

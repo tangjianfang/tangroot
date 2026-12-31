@@ -1,0 +1,10 @@
+{
+  "confidence": 0.95,
+  "low_confidence_regions": [
+    "prepared 方向異常：read.jpg/thumb.jpg 文字逆時針橫躺 90°（字頂朝左），批清單「方向正: True」有誤；已順時針旋正 90° 識讀（work/tmp/tr019_p149_cw90.jpg），與 archive 原 PDF 第 149 頁渲染方向一致",
+    "第一列「文舜次子 子成」與第 148 頁「文舜長子 子成」同名，字形明確，照錄；同名原因待考",
+    "第二、四列「氏」上姓氏原葉空缺，照錄不補"
+  ],
+  "mode": "read",
+  "model": "claude"
+}

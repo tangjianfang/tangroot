@@ -1,0 +1,9 @@
+{
+  "confidence": 0.95,
+  "low_confidence_regions": [
+    "第二列十五字，字距較其餘各列緊，惟逐字可辨",
+    "左下角相機日期戳「2017 04 02」疊壓第八列「之祖為」，三字仍可辨"
+  ],
+  "mode": "read",
+  "model": "claude"
+}

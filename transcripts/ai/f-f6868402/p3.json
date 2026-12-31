@@ -1,0 +1,9 @@
+{
+  "confidence": 0.95,
+  "low_confidence_regions": [
+    "頁中央及右側淡色字跡為背面透印（左右鏡像），已放大核對，未錄入正文",
+    "照片略斜，左下角帶黑邊"
+  ],
+  "mode": "read",
+  "model": "claude"
+}

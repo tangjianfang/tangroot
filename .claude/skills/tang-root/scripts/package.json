@@ -1,0 +1,9 @@
+{
+  "name": "tangroot-scripts",
+  "private": true,
+  "version": "0.1.0",
+  "description": "唐根录脚本的 Node 依赖：word-extractor 用于从 .doc / .wps 取正文",
+  "dependencies": {
+    "word-extractor": "^1.0.4"
+  }
+}

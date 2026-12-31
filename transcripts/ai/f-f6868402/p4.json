@@ -1,0 +1,10 @@
+{
+  "confidence": 0.93,
+  "low_confidence_regions": [
+    "prepared 方向異常：read.jpg/thumb.jpg 文字逆時針橫躺 90°，批清單「方向正: True」有誤；已順時針旋正 90° 識讀（work/tmp/tr010_p4_cw90.jpg），與 archive 原 PDF 第 4 頁渲染方向一致",
+    "粗篩摘要「晉昌唐氏家譜」為橫放誤讀，旋正後題名實為「明宗家譜」",
+    "右列「吳氏梓」下未見「鐫」字，或未寫或被裁"
+  ],
+  "mode": "read",
+  "model": "claude"
+}

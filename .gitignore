@@ -1,0 +1,20 @@
+# 原始资料与中间产物：体积大且含原件，不入库（清单与对照表除外）
+/archive/*
+!/archive/catalog.yaml
+!/archive/catalog.csv
+/work/
+
+# 运行时状态（按机器、按进度变化）
+/state/
+
+# 网站可选的页图副本
+/site/pages/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+node_modules/

@@ -1,0 +1,9 @@
+{
+  "confidence": 0.93,
+  "low_confidence_regions": [
+    "prepared 方向異常：圖像橫躺90°（字頂朝左），與批清單「方向正: True」不符；已旋轉後閱讀，轉錄依旋轉後豎列自右向左",
+    "第四列「己而」之「己」文義為「已」，照錄原形"
+  ],
+  "mode": "read",
+  "model": "claude"
+}
